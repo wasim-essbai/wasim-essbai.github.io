@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0c">
+  <meta name="description" content="Wasim Essbai — researcher at TrustCPS, TU Wien. Verification and runtime monitoring for learning-enabled systems.">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <title>Wasim Essbai — Researcher</title>
+  <link rel="preload" as="image" href="./assets/wasim-conference.jpg">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <a class="wordmark" href="#top" aria-label="Wasim Essbai, home">WASIM ESSBAI</a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#research">Research</a>
+      <a href="#selected-work">Selected work</a>
+      <a href="#news">News</a>
+      <a href="#/beyond">Beyond research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+      <span>Menu</span><span class="menu-symbol" aria-hidden="true">+</span>
+    </button>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile navigation">
+      <a href="#research">Research</a>
+      <a href="#selected-work">Selected work</a>
+      <a href="#news">News</a>
+      <a href="#/beyond">Beyond research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p>TrustCPS · TU Wien<br>Currently at UC Berkeley</p>
+  </div>
+
+  <main id="main-content">
+    <div id="home-page">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-shade" aria-hidden="true"></div>
+        <div class="hero-content page-shell">
+          <p class="hero-kicker">TRUSTCPS · TU WIEN</p>
+          <h1 id="hero-title">Wasim<br>Essbai</h1>
+          <div class="hero-bottom">
+            <p class="hero-statement">Making learning-enabled systems<br>worthy of our trust.</p>
+            <a class="text-link text-link-light" href="#research">Explore my research <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <p class="hero-location">VIENNA <span>↔</span> BERKELEY</p>
+      </section>
+
+      <section class="intro section-pad page-shell" id="research" aria-labelledby="research-title">
+        <div class="section-label">Research</div>
+        <div class="intro-content">
+          <h2 id="research-title">Safety evidence for systems that learn.</h2>
+          <p class="lead">I study verification and runtime monitoring for neural networks—from safety-critical controllers to large language models and vision-language-action agents.</p>
+          <p>My work combines formal guarantees where possible with statistically sound evidence where formal methods do not scale. I am particularly interested in the space between a model’s internal behavior and the safety assumptions we make about its environment.</p>
+        </div>
+        <div class="research-list" aria-label="Research topics">
+          <article class="research-row">
+            <span class="row-index">A</span>
+            <h3>Verification &amp; certified control</h3>
+            <p>Transforming interpretable policies, refining assumptions, and constructing inductive invariants for neural-network controllers.</p>
+          </article>
+          <article class="research-row">
+            <span class="row-index">B</span>
+            <h3>Runtime monitoring &amp; monitorability</h3>
+            <p>Understanding when meaningful runtime assurance is possible and designing monitors that respond to behavioral change.</p>
+          </article>
+          <article class="research-row">
+            <span class="row-index">C</span>
+            <h3>Safety for LLM &amp; VLA agents</h3>
+            <p>Detecting jailbreaks and reasoning–action inconsistencies in language and vision-language-action models.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="selected section-pad" id="selected-work" aria-labelledby="selected-title">
+        <div class="page-shell">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">Selected research</p>
+              <h2 id="selected-title">Work in motion.</h2>
+            </div>
+            <p>A snapshot of submitted manuscripts and ongoing work.<br>Publication details will be added after acceptance.</p>
+          </div>
+          <div class="work-list">
+            <details class="work-item">
+              <summary>
+                <span class="status">Submitted</span>
+                <span class="work-title">Transforming interpretable policies into neural networks</span>
+                <span class="work-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="work-detail"><p>Decision-tree policies offer interpretability, while neural networks integrate naturally with existing learning and verification pipelines. This line of work investigates transformations between the two and their implications for verified control.</p></div>
+            </details>
+            <details class="work-item">
+              <summary>
+                <span class="status">Submitted</span>
+                <span class="work-title">Quantifying and monitoring model behavior</span>
+                <span class="work-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="work-detail"><p>Research on monitorability, certified assumptions, and distributional signals for runtime monitoring—including surprisal-based approaches to identifying unsafe behavior in language models.</p></div>
+            </details>
+            <details class="work-item">
+              <summary>
+                <span class="status status-progress">In progress</span>
+                <span class="work-title">Reasoning–action consistency for VLA driving models</span>
+                <span class="work-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="work-detail"><p>Exploring runtime checks that compare a vision-language-action model’s stated reasoning with its chosen action, with the goal of exposing inconsistencies before they become unsafe behavior.</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="news section-pad page-shell" id="news" aria-labelledby="news-title">
+        <div class="news-copy">
+          <p class="section-label">Current · Berkeley, California</p>
+          <h2 id="news-title">Visiting researcher<br>at UC Berkeley</h2>
+          <p>I am currently on a visiting research stay hosted in Prof. Pierluigi Nuzzo’s group, continuing my work on trustworthy learning-enabled systems.</p>
+          <a class="text-link" href="https://trustcps.eu/" target="_blank" rel="noreferrer">My research group at TU Wien <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="news-image">
+          <img src="./assets/wasim-berkeley.jpg" alt="Wasim Essbai beside the University of California sign in Berkeley" loading="lazy" decoding="async">
+          <figcaption>A new research setting, the same underlying questions.</figcaption>
+        </figure>
+      </section>
+
+      <section class="life-preview" aria-labelledby="life-title">
+        <div class="life-image" role="img" aria-label="Wasim after completing the Valencia Marathon"></div>
+        <div class="life-copy">
+          <p class="section-label section-label-light">Beyond research</p>
+          <h2 id="life-title">A life<br>in motion.</h2>
+          <p>Running teaches me patience. Nature gives me quiet. Travel widens my perspective. Guitar gives me another language.</p>
+          <a class="text-link text-link-light" href="#/beyond">Step beyond research <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="contact section-pad page-shell" id="contact" aria-labelledby="contact-title">
+        <div class="contact-main">
+          <p class="section-label">Contact</p>
+          <h2 id="contact-title">Let’s talk about<br>trustworthy systems.</h2>
+          <p>For research collaborations or conversations about my work, find my current affiliation and contact details through TrustCPS.</p>
+          <a class="text-link" href="https://trustcps.eu/" target="_blank" rel="noreferrer">TrustCPS · TU Wien <span aria-hidden="true">↗</span></a>
+        </div>
+        <img class="contact-portrait" src="./assets/wasim-essbai.png" alt="Portrait of Wasim Essbai" loading="lazy" decoding="async">
+      </section>
+    </div>
+
+    <div id="beyond-page" hidden>
+      <section class="beyond-hero page-shell" aria-labelledby="beyond-title">
+        <a class="back-link" href="#research">← Back to research</a>
+        <p class="section-label">Beyond research</p>
+        <h1 id="beyond-title">Outside the lab,<br>still curious.</h1>
+        <p class="beyond-intro">The things I return to for energy, perspective, and a different kind of focus. Not a checklist—just parts of a life I enjoy keeping in motion.</p>
+      </section>
+
+      <section class="interest running page-shell" aria-labelledby="running-title">
+        <figure class="interest-image portrait-image">
+          <img src="./assets/wasim-valencia-marathon.jpg" alt="Wasim wearing his finisher medal after the Valencia Marathon" loading="lazy" decoding="async">
+          <figcaption>Valencia Marathon · 42.195 km</figcaption>
+        </figure>
+        <div class="interest-copy">
+          <p class="section-label">Running</p>
+          <h2 id="running-title">Two marathons.<br>Many more starting lines.</h2>
+          <p class="interest-lead">I like the honesty of running: progress comes from showing up, listening to your body, and learning to stay patient.</p>
+          <p>Completing two marathons taught me that the race is only the visible part. The real experience is in the months of preparation—the early runs, the difficult sessions, and the small adjustments that gradually add up.</p>
+          <p>I want to keep improving and taking on new challenges, without losing sight of why I started: the simple enjoyment of moving through the world on foot.</p>
+          <p class="interest-note">PROGRESS OVER PERFECTION</p>
+        </div>
+      </section>
+
+      <section class="interest nature" aria-labelledby="nature-title">
+        <div class="page-shell interest-inner">
+          <div class="interest-copy">
+            <p class="section-label">Nature &amp; travel</p>
+            <h2 id="nature-title">Quiet trails.<br>Wide-open horizons.</h2>
+            <p class="interest-lead">I am drawn to peaceful places: a mountain path, a quiet coastline, or an unfamiliar town best explored without hurrying.</p>
+            <p>Hiking gives me time to notice details that are easy to miss. Traveling adds another layer—meeting local communities, encountering different cultures, and seeing familiar assumptions from a new angle.</p>
+            <p>Whether it is a hiking trip or a longer journey, I value travel that feels curious and connected rather than rushed.</p>
+          </div>
+          <figure class="interest-image portrait-image">
+            <img src="./assets/wasim-fortress.jpg" alt="Wasim at Fortaleza Real de São Filipe in Cape Verde" loading="lazy" decoding="async">
+            <figcaption>Fortaleza Real de São Filipe · Cape Verde</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="interest music" aria-labelledby="music-title">
+        <div class="music-photo" role="img" aria-label="Close-up of an acoustic guitar"></div>
+        <div class="music-copy">
+          <p class="section-label section-label-light">Music</p>
+          <h2 id="music-title">A different kind<br>of focus.</h2>
+          <p>I enjoy music and playing guitar. It gives me a slower, more intuitive counterpoint to research: listening closely, repeating a passage, and gradually making something feel natural.</p>
+          <p>There is no finish line to reach. A piece can always be played with a little more attention, feeling, or curiosity.</p>
+          <p class="interest-note">LISTEN · PRACTICE · PLAY</p>
+        </div>
+      </section>
+
+      <section class="beyond-end page-shell">
+        <p>Different settings.<br>The same curiosity.</p>
+        <a class="text-link" href="#top">Return to research <span aria-hidden="true">↑</span></a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-inner">
+      <div><a class="wordmark" href="#top">WASIM ESSBAI</a><p>Researcher · Runner · Traveler · Guitarist</p></div>
+      <div><p>TrustCPS · TU Wien</p><p>Currently visiting UC Berkeley</p></div>
+      <a class="text-link text-link-light" href="https://trustcps.eu/" target="_blank" rel="noreferrer">Research group <span aria-hidden="true">↗</span></a>
+    </div>
+  </footer>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
