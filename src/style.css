@@ -203,3 +203,10 @@ p{max-width:68ch}
 }
 @media (min-width:1440px){.site-header{padding-inline:max(56px,calc((100vw - 1320px)/2))}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+.inline-link{text-decoration:underline;text-underline-offset:3px}
+.work-authors{margin-bottom:12px}
+.work-authors strong{color:var(--paper);font-weight:600}
+.work-links{display:flex;flex-wrap:wrap;gap:20px;font:700 11px/1.6 var(--font-mono);letter-spacing:.08em;text-transform:uppercase}
+.work-links a{color:var(--paper)}
+.work-links a:hover{opacity:.72}
+.publications-all{margin-top:40px}
