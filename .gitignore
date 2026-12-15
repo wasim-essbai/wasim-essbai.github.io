@@ -1,4 +1,5 @@
 node_modules/
+wasim-website-mock/
 dist/
 .next/
 .nuxt/
